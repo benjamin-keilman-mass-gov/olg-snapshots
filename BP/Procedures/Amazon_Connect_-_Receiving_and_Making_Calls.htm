@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"><head>
+  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=3, user-scalable=yes"/>
+  <meta name="version" content="2022.6.0"/>
+  <link rel="StyleSheet" href="../../template/styles/topic.min.css" type="text/css"/>
+  <link rel="StyleSheet" data-skin="true" type="text/css" href="../../template/OLG/layout.css"/>
+  <link rel="StyleSheet" data-skin="true" href="../../template/OLG/userstyles.css" type="text/css"/>
+  
+    <link rel="shortcut icon" type="image/png" href="../../DTA logo black and white.png"/>
+    
+  <script data-relpath="../.." src="../../template/scripts/csh-redirect.js" type="text/javascript"></script>
+<link rel="stylesheet" type="text/css" href="../../assets/css/OLGNew.css"/>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+  <meta name="generator" content="Adobe RoboHelp 2026"/>
+  <title>Amazon Connect - Receiving and Making Calls</title>
+  <meta name="topic-status" content="Complete"/>
+  <link rel="stylesheet" type="text/css" href="../../assets/css/OLGNew.css"/>
+  <meta name="template" content="../../assets/layouts/MA.htt"/>
+  <meta name="search-keywords" content="Amazon Connect - Receiving and Making Calls"/>
+  <meta name="rh-index-keywords" content="Amazon Connect - Receiving and Making Calls"/>
+<meta name="rh-version" content="2026.03.13"/></head>
+
+<body class="rh-BODY-wrapper">
+  <div class="cookie-widget-holder" id="cookie-status-widget-holder"></div>
+  <div class="RH-LAYOUT-HEADER-skip-content-container" id="skip-to-content"></div>
+  <header class="RH-LAYOUT-HEADER-container" role="banner">
+    <div class="RH-LAYOUT-HEADER-logo-box  ">
+      <div class="RH-LAYOUT-HEADER-logo" id="logo-holder"></div>
+      <div class="RH-LAYOUT-HEADER-title" id="topic-title-holder"></div>
+    </div>
+    <div class="RH-LAYOUT-HEADERMENU-container" id="header-menu"></div>
+    <div class="search-placeholder-class" id="search-with-help"></div>
+  </header>
+  <main role="main" class="RH-LAYOUT-BODY-container">
+    <div class="RH-LAYOUT-SEARCHRESULTS" id="rh-searchresults"></div>
+    <div class="RH-LAYOUT-LEFTPANEL-container" id="rh-leftpanel"></div>
+    <div class="rh-layout-BODY-main" id="rh-layout-main">
+      <div class="RH-LAYOUT-TOOLBAR-toolbar-box" id="rh-toolbar"></div>
+      <div class="rh-layout-BODY-body">
+        <div class="RH-LAYOUT-CENTERPANEL-container">
+          <div class="rh-layout-selectdetails" id="rh-selectdetails"></div>
+          <div class="RH-LAYOUT-CENTERPANEL-topic-box" id="rh-topic">
+  <div style="background-color: #388557">
+    <p><span style="color:#ffffff;"><span style="background-color:#388557;"><span style="font-weight:bold;">An official website of the Commonwealth of Massachusetts  <a class="dropspot" data-rhwidget="DropSpot" data-target="drop-down5" href="#" style="color: #FFFFFF"><span data-open-text="true" data-skip-index="true">Here&#39;s how you know</span><span data-close-text="true">Here&#39;s how you know</span></a></span></span></span></p>
+    <div class="droptext" data-targetname="drop-down5">
+      <p><img src="../../assets/images/Mass.gov-header-expanision-text.png"/></p>
+    </div>
+  </div>
+  <div>
+  <h1>Amazon Connect - Receiving &amp; Making Calls</h1>
+  <h2>Receiving Calls</h2>
+  <h3><span style="background-color:#f2f2f2">Using RedSky</span></h3>
+  <p><span style="background-color:#f2f2f2;">Before taking calls in Amazon Connect, you must confirm that RedSky is running and that your correct work location is showing. To do this you must:</span></p>
+  <ol class="Decimal">
+    <li><span style="background-color:#f2f2f2;">Locate the RedSky icon on the bottom right-hand corner of your computer screen.</span></li>
+    <li><span style="background-color:#f2f2f2;">Open RedSky</span></li>
+    <li><span style="background-color:#f2f2f2;">Confirm that the displayed location is correct.</span></li>
+  </ol>
+  <p><span style="background-color:#f2f2f2;">For additional setup guidance or troubleshooting, refer to the <a href="../../assets/docs/olg docs/guides/MyE911-RedSky-Install.pdf">How to Set Up RedSky Job Aid</a>. <a class="dropspot" data-rhwidget="DropSpot" data-target="drop-down3" href="#"><span data-open-text="true" data-skip-index="true">View/Hide</span><span data-close-text="true">View/Hide</span></a></span></p>
+  <div class="droptext" data-targetname="drop-down3">
+    <figure><img src="../../assets/images/amazon-connect-receiving-making-calls1.png"/>
+      <figcaption><em>Figure 1: Image of steps 1 and 2 of how to open RedSky</em></figcaption>
+    </figure>
+    <figure><img src="../../assets/images/amazon-connect-receiving-making-calls2.png"/>
+      <figcaption><em>Figure 2: Image of step 3 confirming that location is correct in RedSky</em></figcaption>
+    </figure>
+  </div>
+  <p class="Note"><span style="background-color:#f2f2f2;"><strong style="background-color: #f2f2f2">Important:</strong> You must keep RedSky running while you are using Amazon Connect as it supports emergency location information.</span></p>
+  <h3>Accepting an Inbound Call</h3>
+  <p>When a call comes in, you&#39;ll see it in your Contact Control Panel.</p>
+  <ol class="Decimal">
+    <li>an incoming call notification will appear in your Contact Control Panel</li>
+    <li>select Accept to connect</li>
+    <li>greet your client and proceed with your call as normal</li>
+    <li>look up your client in BEACON using their last 4 of SSN, APID, or EBT number to authenticate them</li>
+  </ol>
+  <h3><span style="background-color:#f2f2f2;">Reviewing Caller Information During a Call</span></h3>
+  <p><span style="background-color:#f2f2f2;">Caller details can be reviewed in the Caller Details section of Amazon Connect. If available, the following information can be viewed:</span></p>
+  <ul class="Disc">
+    <li><span style="background-color:#f2f2f2;">client’s Agency ID</span></li>
+    <li><span style="background-color:#f2f2f2;">client’s preferred language</span></li>
+    <li><span style="background-color:#f2f2f2;">language selected through IVR</span></li>
+    <li><span style="background-color:#f2f2f2;">Queue, and</span></li>
+    <li><span style="background-color:#f2f2f2;">Call summarization. <a class="dropspot" data-rhwidget="DropSpot" data-target="drop-down4" href="#"><span data-open-text="true" data-skip-index="true">View/Hide</span><span data-close-text="true">View/Hide</span></a></span></li>
+  </ul>
+  <div class="droptext" data-targetname="drop-down4">
+    <figure><img src="../../assets/images/amazon-connect-receiving-making-calls3.png"/>
+      <figcaption><em>Figure 3: Image of Caller Details panel of Amazon Connect</em></figcaption>
+    </figure>
+  </div>
+  <h3>Declining a Call</h3>
+  <p>Declining a call does not send it directly to voicemail. When you select Reject call, the call briefly pauses and then rings again - right back to you or back into your phone queue to another available worker.</p>
+  <p>If you are not ready to take another call you must change your status to either Busy or Offline. <a class="dropspot" data-rhwidget="DropSpot" data-target="drop-down" href="#"><span data-open-text="true" data-skip-index="true">View/Hide</span><span data-close-text="true">View/Hide</span></a></p>
+  <div class="droptext" data-targetname="drop-down">
+    <figure><img src="../../assets/images/amazon-connect-calls1.png"/>
+      <figcaption><span style="font-style:italic;">Figure 4: Image showing steps 1 through 4 – accepting calls in Amazon Connect</span></figcaption>
+    </figure>
+  </div>
+  <h3>Closing Out a Call</h3>
+  <p>When you are ready to close out a call you must</p>
+  <ol class="Decimal">
+    <li>select End call: you&#39;ll be automatically moved to After Call Work. You can use this time to complete updates and enter your narrative in BEACON. No new calls will come in while in the After Call Work status</li>
+    <li>select Close contact when you are done</li>
+    <li>select a code that best describes the outcome of the call from the Disposition codes drop down</li>
+    <li>select Submit to confirm the code selected. This will close the contact and automatically return you to your previous status <a class="dropspot" data-rhwidget="DropSpot" data-target="drop-down1" href="#"><span data-open-text="true" data-skip-index="true">View/Hide</span><span data-close-text="true">View/Hide</span></a>
+      <div class="droptext" data-targetname="drop-down1">
+        <figure><img src="../../assets/images/amazon-connect-calls2.png"/>
+          <figcaption><span style="font-style:italic;">Figure 5: Image showing how to end a call in Amazon Connect</span></figcaption>
+        </figure>
+        <figure><img src="../../assets/images/amazon-connect-calls3.png"/>
+          <figcaption><span style="font-style:italic;">Figure 6: Image of Disposition codes drop-downs</span></figcaption>
+        </figure>
+        <figure><img src="../../assets/images/amazon-connect-calls4.png"/>
+          <figcaption><em>Figure 7: Image of Disposition codes screen where staff wills elect Submit to close the call</em></figcaption>
+        </figure>
+      </div>
+    </li>
+  </ol>
+  <hr/>
+  <h2>Making Calls</h2>
+  <p>You can make calls directly from your workspace. When you call a client, they&#39;ll see &quot;Department of Transitional Assistance&quot; on their screen — not your personal number or any individual information. To make a call from your Agent Workspace you must:</p>
+  <ol class="Decimal">
+    <li>select Number pad to open the dial screen</li>
+    <li>type in the client&#39;s phone number and select Call to connect</li>
+    <li>once you&#39;re connected, you can use Hold, Mute, or Quick connects as needed during the call</li>
+    <li>select End call when you&#39;re done</li>
+  </ol>
+  <p class="Note" style="margin-left: 40px"><span style="margin-left:0px;"><strong>Note:</strong> Amazon Connect will automatically move you to After Call Work so you can take the time you need to finish your work in BEACON.</span></p>
+  <ol class="Decimal">
+    <li value="5">select Close contact when you&#39;re ready <a class="dropspot" data-rhwidget="DropSpot" data-target="drop-down2" href="#"><span data-open-text="true" data-skip-index="true">View/Hide</span><span data-close-text="true">View/Hide</span></a>
+      <div class="droptext" data-targetname="drop-down2">
+        <figure><img src="../../assets/images/amazon-connect-calls5.png"/>
+          <figcaption><em>Figure 8: Image of steps 1 through 6 of making calls in Amazon Connect</em></figcaption>
+        </figure>
+      </div>
+    </li>
+  </ol>
+  <hr/>
+  <h2>Related Topics</h2>
+  <p><a href="Amazon_Connect_-_Overview.htm">Amazon Connect - Overview</a></p>
+  <p><a href="Amazon_Connect_-_Mid_Call_Tools.htm">Amazon Connect – Mid Call Tools</a></p>
+  <p><a href="Amazon_Connect_-_Voicemail_Set-up_and_Management.htm">Amazon Connect – Voicemail set Up and Management</a></p>
+  <hr/>
+  <h3>Last Update: December 3, 2026</h3>
+  <p> </p>
+
+</div>
+  <div>
+    <table border="1" cellpadding="1" cellspacing="1" style="border-collapse:collapse;width:100%;background-color:#F2F2F2;border-left-style:none;border-top-style:none;border-right-style:none;border-bottom-style:none">
+      <colgroup>
+        <col style="width: 334px;"/>
+        <col style="width: 181px;"/>
+        <col style="width: 203px;"/>
+        <col style="width: 311px;"/>
+      </colgroup>
+      <tbody>
+        <tr>
+          <td colspan="2" rowspan="1" style="font-family: Calibri;border-left-style: none;border-top-style: none;border-right-style: none;border-bottom-style: none">
+            <p><a href="https://www.mass.gov/"><img src="../../assets/images/state-seal-footer.png"/></a></p>
+          </td>
+          <td colspan="2" rowspan="1" style="font-family: Calibri;border-left-style: none;border-top-style: none;border-right-style: none;border-bottom-style: none">
+            <p style="vertical-align: top"><a href="https://www.mass.gov/massachusetts-state-organizations"><img src="../../assets/images/state-orgs-footer.png"/></a></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="font-family: Calibri;font-weight: bold;font-size: 22px;border-left-style: none;border-top-style: none;border-right-style: none;border-bottom-style: none"><a href="https://www.mass.gov/info-details/enterprise-digital-accessibility-statement" style="color: #000000" target="_blank">Digital Accessibility Statement</a></td>
+          <td style="font-family: Calibri;font-weight: bold;font-size: 22px;border-left-style: none;border-top-style: none;border-right-style: none;border-bottom-style: none"><a href="https://www.mass.gov/massgov-privacy-policy" style="color: #000000" target="_blank">Privacy Policy</a></td>
+          <td style="font-family: Calibri;font-weight: bold;font-size: 22px;border-left-style: none;border-top-style: none;border-right-style: none;border-bottom-style: none;color: #000000"><a href="https://www.mass.gov/massgov-site-policies" style="color: #000000">Site Policies</a></td>
+          <td style="font-family: Calibri;font-weight: bold;font-size: 22px;border-bottom-style: none;border-left-style: none;border-top-style: none;border-right-style: none;color: #000000"><a href="https://www.mass.gov/topics/public-records-requests" style="color: #000000">Public Records Requests</a></td>
+        </tr>
+        <tr style="border-top-style: none;border-left-style: none;border-right-style: none;border-bottom-style: none">
+          <td colspan="4" style="border-left-style: none;border-top-style: none;border-right-style: none;border-bottom-style: none">
+            <p style="margin-bottom:11px"><span style="font-size:12pt"><span style="line-height:115%"><span style="font-family:Aptos,sans-serif"><b>
+                      <font size="3">
+                        <font face="Calibri"><span style="font-size:12.0pt"><span style="line-height:115%"><span style="font-family:&quot;Calibri&quot;,sans-serif"><span style="font-weight:bold">© 2026 Commonwealth of Massachusetts.</span></span></span></span></font>
+                      </font>
+                    </b></span></span></span></p>
+            <p style="margin-bottom:11px">
+              <font size="3">
+                <font face="Calibri">Mass.gov is a registered service mark of the Commonwealth of Massachusetts.</font>
+              </font>
+            </p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+          <div class="RH-LAYOUT-BRS-container" id="rh-brs"></div>
+        </div>
+        <div class="RH-LAYOUT-RIGHTPANEL-container" id="rh-rightpanel"></div>
+      </div>
+    </div>
+  </main>
+  <footer role="contentinfo" class="RH-LAYOUT-FOOTER-container" id="rh-footer"></footer>
+  <script type="text/javascript">//<![CDATA[
+
+    gRootRelPath = "../.."
+    gCommonRootRelPath = "../.."
+    gTopicId = "13.2.8.1.0_2"
+  
+//]]></script>
+
+
+  <script src="../../template/scripts/topicpage.js"></script>
+  <script src="../../whxdata/layoutconfig.js"></script>
+  <script src="../../whxdata/brsdata.js"></script>
+
+  
+    
+      
+          
+
+            
+              
+                <link rel="StyleSheet" href="../../template/OLG/montserratwebfont.css" type="text/css"/>
+                
+                  
+
+
+</body></html>
