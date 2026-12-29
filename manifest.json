@@ -279,14 +279,6 @@
     ]
   },
   {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/NoticeForms/NF_PregInfo.htm",
-    "title": "Pregnancy Information Update",
-    "breadcrumb": [
-      "Forms",
-      "Cross Program Forms"
-    ]
-  },
-  {
     "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/BP/Procedures/BPp_Proc_Unread_Doc.htm",
     "title": "Processing Unreadable Documents",
     "breadcrumb": [
@@ -4744,8 +4736,8 @@
     ]
   },
   {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/TAFDC/ProgramNFReq/Child_AssSupportRightsClaim.htm",
-    "title": "Completing the Assignment of Support Rights, Cooperation with Child Support, or Good Cause Claim Form",
+    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/TAFDC/ProgramNFReq/ChildSupportAgreementForm.htm",
+    "title": "Completing the Child Support Agreement Form (TA 34/36)",
     "breadcrumb": [
       "TAFDC",
       "Program Nonfinancial Requirements",
@@ -4814,8 +4806,8 @@
     ]
   },
   {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/TAFDC/ProgramNFReq/Child_IntroGoodCausehtm.htm",
-    "title": "Introduction to Child Support Good Cause",
+    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/TAFDC/ProgramNFReq/ChildSupportCoopGoodCause.htm",
+    "title": "Child Support Cooperation and Good Cause",
     "breadcrumb": [
       "TAFDC",
       "Program Nonfinancial Requirements",
@@ -4903,28 +4895,8 @@
     ]
   },
   {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/TAFDC/ProgramNFReq/Child_DenTermFailure2Coop.htm",
-    "title": "Denials and Terminations for Failure to Cooperate",
-    "breadcrumb": [
-      "TAFDC",
-      "Program Nonfinancial Requirements",
-      "Child Support",
-      "Noncooperation with Child Support Efforts"
-    ]
-  },
-  {
     "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/https://massgov.sharepoint.com/:b:/r/sites/DTA-Feed/TAO_ops/DOR-CSS-Contacts.pdf?csf=1&web=1&e=rAdPSW",
     "title": "DOR/CSS Email Contacts",
-    "breadcrumb": [
-      "TAFDC",
-      "Program Nonfinancial Requirements",
-      "Child Support",
-      "Noncooperation with Child Support Efforts"
-    ]
-  },
-  {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/TAFDC/ProgramNFReq/Chils_RefusalAssignFinMedSupRights.htm",
-    "title": "Refusal to Assign Financial and Medical Support Rights",
     "breadcrumb": [
       "TAFDC",
       "Program Nonfinancial Requirements",
@@ -6699,14 +6671,6 @@
     ]
   },
   {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/NoticeForms/NF_PregInfo.htm",
-    "title": "Pregnancy Information Update",
-    "breadcrumb": [
-      "Notices/Forms",
-      "Cross Program"
-    ]
-  },
-  {
     "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/BP/Procedures/BPp_Proc_Unread_Doc.htm",
     "title": "Processing Unreadable Documents",
     "breadcrumb": [
@@ -7363,22 +7327,6 @@
     "breadcrumb": [
       "Cross Programs",
       "Assisting Person"
-    ]
-  },
-  {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/CrossProg/AutoClnts_PregStatusUpdate.htm",
-    "title": "Automating Clients Pregnancy Status Update",
-    "breadcrumb": [
-      "Cross Programs",
-      "Automating Clients Pregnancy Status Update"
-    ]
-  },
-  {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/CrossProg/AutoClnts_CaseMgrResponsPregUpdate.htm",
-    "title": "Case Manager Responsibilities for Pregnancy Update",
-    "breadcrumb": [
-      "Cross Programs",
-      "Automating Clients Pregnancy Status Update"
     ]
   },
   {
@@ -8559,8 +8507,8 @@
     ]
   },
   {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/CrossProg/MassHealthEAProg.htm",
-    "title": "MassHealth and Economic Assistance Programs",
+    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/CrossProg/MassHealthEligChngTAFDC-EAEDC.htm",
+    "title": "MassHealth Eligibility Changes for TAFDC and EAEDC Clients",
     "breadcrumb": [
       "Cross Programs",
       "MassHealth"
@@ -8740,6 +8688,13 @@
     "breadcrumb": [
       "Cross Programs",
       "Overpayments and Recovery"
+    ]
+  },
+  {
+    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/CrossProg/PregStatusUpdate.htm",
+    "title": "Pregnancy Status Update",
+    "breadcrumb": [
+      "Cross Programs"
     ]
   },
   {
@@ -10555,15 +10510,6 @@
     ]
   },
   {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/BP/Procedures/Handling_MassHealth-Related_Inquiries.htm",
-    "title": "Handling MassHealth-Related Inquiries",
-    "breadcrumb": [
-      "Business Process (BP)",
-      "Procedures",
-      "Phone Procedures"
-    ]
-  },
-  {
     "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/BP/Procedures/BPp_Escalating_CC.htm",
     "title": "Escalating Client Calls",
     "breadcrumb": [
@@ -10742,6 +10688,13 @@
   {
     "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/SelfServ/SSO_DTAConMobileApp.htm",
     "title": "DTA Connect Mobile App",
+    "breadcrumb": [
+      "Self-Service Options"
+    ]
+  },
+  {
+    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/SelfServ/DTA_Virtual_Assistant.htm",
+    "title": "DTA Connect Virtual Assistant",
     "breadcrumb": [
       "Self-Service Options"
     ]
@@ -11025,13 +10978,6 @@
   {
     "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/COVID/COVID_HLLiaison.htm",
     "title": "Homeless Liaison",
-    "breadcrumb": [
-      "COVID-19"
-    ]
-  },
-  {
-    "url": "https://eohhs.ehs.state.ma.us/DTA/PolicyOnline/BEACON5/!SSL!/WebHelp/COVID/COVID_InfClientsBenefits.htm",
-    "title": "Informing Clients about Possible TAFDC and EAEDC benefits",
     "breadcrumb": [
       "COVID-19"
     ]
